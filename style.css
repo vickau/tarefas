@@ -1,0 +1,197 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f4f6f9;
+  color: #333;
+  padding: 30px 15px;
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #1e293b;
+  font-size: 1.8rem;
+}
+
+h2 {
+  margin-bottom: 10px;
+  font-size: 1.15rem;
+  color: #334155;
+}
+
+input,
+select {
+  padding: 10px 12px;
+  margin-bottom: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  width: 100%;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+input:focus,
+select:focus {
+  border-color: #3b82f6;
+}
+
+button {
+  background-color: #3b82f6;
+  color: #ffffff;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  opacity: 0.9;
+  transition: opacity 0.2s, transform 0.1s;
+}
+
+button:hover {
+  opacity: 1;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* Seções de Busca e Filtro */
+.search,
+.filter {
+  border-bottom: 1px solid #e2e8f0;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+}
+
+.filter-options {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.filter-options > div {
+  flex: 1;
+}
+
+.filter-options p {
+  margin-bottom: 6px;
+  font-size: 0.9rem;
+  color: #475569;
+  font-weight: 500;
+}
+
+.sort-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.sort-buttons button {
+  flex: 1;
+}
+
+/* Lista de Tarefas */
+.todo-list {
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.todo {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  transition: background-color 0.2s;
+}
+
+.todo:hover {
+  background-color: #f1f5f9;
+}
+
+.todo .content p:first-child {
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 4px;
+}
+
+.todo .category {
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+.todo.completed .content {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.todo .actions {
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.complete {
+  background-color: #10b981;
+}
+
+.remove {
+  background-color: #ef4444;
+}
+
+.empty-message {
+  text-align: center;
+  color: #94a3b8;
+  font-size: 0.95rem;
+  padding: 15px 0;
+}
+
+/* Formulário de Criação */
+.todo-form {
+  padding-bottom: 10px;
+}
+
+.todo-form button[type="submit"] {
+  width: 100%;
+  padding: 10px;
+  font-size: 1rem;
+  margin-top: 4px;
+}
+
+@media (max-width: 480px) {
+  .filter-options {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .todo {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .todo .actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+}

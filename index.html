@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lista de Tarefas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>Lista de Tarefas</h1>
+
+    <!-- Pesquisar -->
+    <div class="search">
+      <h2>Pesquisar:</h2>
+      <input
+        type="text"
+        id="search-input"
+        placeholder="Digite para pesquisar..."
+      />
+    </div>
+
+    <!-- Filtrar -->
+    <div class="filter">
+      <h2>Filtrar:</h2>
+      <div class="filter-options">
+        <div>
+          <p>Status:</p>
+          <select id="filter-select">
+            <option value="All">Todas</option>
+            <option value="Completed">Completas</option>
+            <option value="Incomplete">Incompletas</option>
+          </select>
+        </div>
+        <div>
+          <p>Ordem alfabética:</p>
+          <div class="sort-buttons">
+            <button type="button" id="sort-asc">Asc</button>
+            <button type="button" id="sort-desc">Desc</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lista de Tarefas -->
+    <div class="todo-list" id="todo-list"></div>
+
+    <!-- Criar Tarefa -->
+    <div class="todo-form">
+      <h2>Criar tarefa:</h2>
+      <form id="todo-form">
+        <input
+          type="text"
+          id="todo-title"
+          placeholder="Digite o título"
+        />
+        <select id="todo-category">
+          <option value="">Selecione uma categoria</option>
+          <option value="Trabalho">Trabalho</option>
+          <option value="Pessoal">Pessoal</option>
+          <option value="Estudos">Estudos</option>
+        </select>
+        <button type="submit">Criar tarefa</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
